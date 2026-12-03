@@ -9,6 +9,8 @@
 #include <QResizeEvent>
 #include <QSlider>
 #include <QVBoxLayout>
+#include <QHBoxLayout>
+#include <QFont>
 #include <QSizePolicy>
 #include <QDebug>
 
